@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Apotek PBO</title>
+  <script src="pbo.js" defer></script>
+</head>
+<body>
+  <h2>Apotek Sederhana</h2>
+
+  <!-- Form Pasien -->
+  <h3>Data Pasien</h3>
+  <label>Nama: </label><input type="text" id="nama"><br><br>
+  <label>Alamat: </label><input type="text" id="alamat"><br><br>
+  <label>Umur: </label><input type="number" id="umur"><br><br>
+  <label>Jenis Kelamin: </label>
+  <select id="jk">
+    <option value="Laki-laki">Laki-laki</option>
+    <option value="Perempuan">Perempuan</option>
+  </select><br><br>
+  <label>Uang Dimiliki (Rp): </label>
+<input type="text" id="uang" placeholder="contoh: 50000"><br><br>
+  <button onclick="mulaiBelanja()">Mulai Belanja</button>
+
+  <hr>
+
+  <!-- Daftar Obat -->
+  <h3>Daftar Obat Tersedia:</h3>
+  <div id="daftar-obat"></div>
+
+  <!-- Keranjang -->
+  <h3>Keranjang Belanja:</h3>
+  <ul id="keranjang"></ul>
+
+  <h3>Total Belanja: Rp <span id="total">0</span></h3>
+  <h3 id="info-uang"></h3>
+  <button onclick="cetakStruk()">Cetak Struk</button>
+
+  <hr>
+
+  <!-- Riwayat Pasien -->
+  <h3>Riwayat Pasien:</h3>
+  <div id="riwayat"></div>
+</body>
+</html>
